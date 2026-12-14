@@ -1,0 +1,28 @@
+# Unreal Engine build & cache artifacts
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+**/.vs/
+**/.vscode/
+**/.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.pdb
+*.obj
+
+# Local MCP test scratch project & helper
+UnrealMCPProject/
+start-unreal-headless.ps1
+
+# Heavy template variants not needed for the stealth showcase
+01-Tactical-Stealth/Content/Variant_Combat/
+01-Tactical-Stealth/Content/Variant_Platforming/
+01-Tactical-Stealth/Content/Variant_SideScrolling/
+01-Tactical-Stealth/Content/__ExternalActors__/
+01-Tactical-Stealth/Content/__ExternalObjects__/
+01-Tactical-Stealth/Content/ThirdPerson/
